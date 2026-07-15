@@ -1,0 +1,11 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# PyTorch & YOLO Models (Large binary files)
+*.pt
+
+# Python caches
+__pycache__/
+*.pyc
